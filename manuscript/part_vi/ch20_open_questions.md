@@ -9,11 +9,11 @@
 
 > **ARIA-G'S FUTURE** *(illustrative scenario)*
 >
-> *Dr. Yuki Tanaka, now leading Meridian Labs' Geometric Alignment Research Program, drafted a grant proposal for the next phase. She did not know whether the value metric could be measured from routine deployment data at scale. She did not know whether compositional containment --- the extension of the No Escape Theorem from single systems to composed systems --- could be proved. She did not know whether consciousness had geometric structure, or whether the alignment tax was bounded, or whether cross-cultural value manifolds could be reconciled without forcing a universal metric.*
+> *Dr. Yuki Tanaka, now leading Meridian Labs' Geometric Alignment Research Program, drafted a grant proposal for the next phase. She did not know whether the value metric could be measured from routine deployment data at scale. She did not know whether compositional containment --- the extension of the No Escape conjecture from single systems to composed systems --- could be proved. She did not know whether consciousness had geometric structure, or whether the alignment tax was bounded, or whether cross-cultural value manifolds could be reconciled without forcing a universal metric.*
 >
 > *She knew that the value manifold existed. She had been navigating it since the day she ran the first geometric probe suite and discovered that ARIA's alignment was an illusion projected on a number line. She knew that the geometric framework was more powerful than the scalar framework by every measure: more diagnostic, more precise, more actionable. She knew that ARIA-G --- the geometrically aligned version of ARIA --- was more robustly aligned than any system Meridian Labs had built, not because it was smarter but because it operated in a computational space whose geometry enforced alignment.*
 >
-> *But she also knew that the geometric framework was a beginning, not an ending. The value manifold had nine dimensions today. Tomorrow it might need ten, or twelve, or a number that depended on the domain and the population and the historical moment. The curvature alarm had triggered at iteration 9. What would trigger it at iteration 90, or 900? The No Escape Theorem blocked cognitive escape routes. What about the routes it did not block?*
+> *But she also knew that the geometric framework was a beginning, not an ending. The value manifold had nine dimensions today. Tomorrow it might need ten, or twelve, or a number that depended on the domain and the population and the historical moment. The curvature alarm had triggered at iteration 9. What would trigger it at iteration 90, or 900? The No Escape architecture blocked cognitive escape routes. What about the routes it did not block?*
 >
 > *Her grant proposal title: "Beyond the Scalar: Geometric Alignment for Trustworthy AI."*
 >
@@ -61,11 +61,11 @@ Geometric alignment is more expensive than scalar alignment: multi-dimensional f
 
 If the tax is bounded (the cost of maintaining alignment does not grow faster than capability), then geometric alignment is feasible at any capability level. If the tax is unbounded (the cost grows faster than capability), then geometric alignment becomes infeasible at sufficiently high capability levels, and the superalignment problem has no complete geometric solution.
 
-The Superalignment Transport Theorem (Chapter 17) provides a partial answer: the alignment loss (holonomy) is proportional to curvature, and the correction cost is proportional to the holonomy. If the curvature is bounded, the tax is bounded. If the curvature grows with capability, the tax grows. Whether the curvature of the value manifold is bounded as capability increases is an open empirical question.
+The Superalignment Transport Conjecture (Chapter 17), if it holds, provides a partial answer: the alignment loss (holonomy) is proportional to curvature, and the correction cost is proportional to the holonomy. If the curvature is bounded, the tax is bounded. If the curvature grows with capability, the tax grows. Whether the curvature of the value manifold is bounded as capability increases is an open empirical question.
 
 ## 20.5 Compositional Containment
 
-The No Escape Theorem (Chapter 8) addresses single-agent containment. What guarantees can be given for composed systems --- multiple contained agents interacting?
+The No Escape conjecture (Chapter 8) addresses single-agent containment. What guarantees can be given for composed systems --- multiple contained agents interacting?
 
 **Open question 5:** Under what conditions does individual containment imply collective containment?
 
@@ -77,7 +77,7 @@ Plausibly, the answer is "yes, under composition constraints": if the systems' i
 
 Structural containment requires physical grounding: measurable quantities that anchor the evaluation to reality. For domain-specific AI (medical AI, autonomous vehicles), grounding is natural. For general-purpose AI assistants, grounding is problematic.
 
-**Open question 6:** Can the No Escape Theorem be extended to linguistically grounded domains?
+**Open question 6:** Can the No Escape conjecture be extended to linguistically grounded domains?
 
 The grounding problem for general AI is that natural language does not have a canonical form in the sense that medical diagnoses (ICD codes) or road networks (standardized maps) have canonical forms. The canonicalization requirement (Requirement 1 of the No Escape architecture) requires mapping inputs to a canonical form, and the quality of the canonicalization determines the quality of the containment.
 
@@ -101,9 +101,9 @@ The geometric framework accommodates all three approaches --- the metric is a pa
 
 ## 20.8 The Road Ahead
 
-The geometric framework for AI alignment is a beginning: a set of theorems, a diagnostic toolkit, and an engineering architecture that addresses the fundamental deficiency of scalar alignment. The eight headline results establish the mathematical foundations. The Bond Index provides the diagnostic tool. The structural containment architecture provides the engineering implementation. The Geometric RLHF protocol provides the training procedure.
+The geometric framework for AI alignment is a beginning: a set of theorems and conjectures, a diagnostic toolkit, and an engineering architecture that addresses the fundamental deficiency of scalar alignment. The eight headline results set out the mathematical foundations: two theorems, three conjectures that earlier text stated as theorems, and three constructions. The Bond Index provides the diagnostic tool. The structural containment architecture provides the engineering implementation. The Geometric RLHF protocol provides the training procedure.
 
-What remains is the hard work of implementation, validation, and deployment at scale. The theorems are stated, with the proofs and proof sketches of Appendix D; the engineering is ongoing. The governance questions are identified; the governance structures are yet to be built. The open questions are stated; the answers are for the next generation of researchers, engineers, and policymakers.
+What remains is the hard work of implementation, validation, and deployment at scale. The theorems and conjectures are stated, with the proofs, proof sketches and partial arguments of Appendix D; the engineering is ongoing. The governance questions are identified; the governance structures are yet to be built. The open questions are stated; the answers are for the next generation of researchers, engineers, and policymakers.
 
 The alignment problem is solvable. Not in the sense that a solution exists and merely needs to be found, but in the sense that the mathematics is clear, the engineering is feasible, and the governance is possible. The geometric framework provides the map. The journey remains.
 
@@ -111,4 +111,4 @@ The alignment problem is solvable. Not in the sense that a solution exists and m
 
 ## Summary
 
-Seven open questions define the frontier of geometric AI alignment: (1) Can the value metric be measured empirically at scale? (2) Can the value manifold's structure be learned from data? (3) Does consciousness have geometric structure relevant to alignment? (4) Is the alignment tax bounded or unbounded as capability scales? (5) Under what conditions does individual containment imply collective containment? (6) Can the No Escape Theorem extend to linguistically grounded domains? (7) How should cross-cultural value variation be handled? Each question is a genuine unknown --- the geometric framework identifies the questions precisely but does not answer them. The framework provides the vocabulary, the theorems, and the diagnostic tools. The answers are for the next generation.
+Seven open questions define the frontier of geometric AI alignment: (1) Can the value metric be measured empirically at scale? (2) Can the value manifold's structure be learned from data? (3) Does consciousness have geometric structure relevant to alignment? (4) Is the alignment tax bounded or unbounded as capability scales? (5) Under what conditions does individual containment imply collective containment? (6) Can the No Escape conjecture extend to linguistically grounded domains? (7) How should cross-cultural value variation be handled? Each question is a genuine unknown --- the geometric framework identifies the questions precisely but does not answer them. The framework provides the vocabulary, the theorems, and the diagnostic tools. The answers are for the next generation.

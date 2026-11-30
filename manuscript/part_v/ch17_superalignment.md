@@ -53,7 +53,7 @@ Parallel transport preserves the "alignment" of the value tensor relative to the
 
 ## 17.4 Holonomy as Alignment Loss
 
-**Theorem 17.1 (Superalignment Transport Theorem).** *The holonomy of parallel transport of human values from $\mathcal{V}$ to $\mathcal{V}'$ measures the irreducible alignment loss from capability asymmetry:*
+**Conjecture 17.1 (Superalignment Transport Conjecture).** [Conjecture; earlier text stated it as a theorem. The argument of Appendix D.5 does not prove it. Holonomy is defined for closed loops, while Definition 17.2 transports along an open path from $\mathcal{V}$ to $\mathcal{V}'$. The Ambrose-Singer theorem gives an equivalence for the holonomy group over all loops, not for the holonomy of one loop. When the curvature components named below vanish, the forward step gives at most that transport keeps vectors of $T\mathcal{V}$ inside $T\mathcal{V}$; it can still rotate them there, so the holonomy need not be trivial. And the index condition below names planes spanned by two $\mathcal{V}$ directions or two extension directions, not the mixed plane its sentence describes.] *The holonomy of parallel transport of human values from $\mathcal{V}$ to $\mathcal{V}'$ measures the irreducible alignment loss from capability asymmetry:*
 
 $$\text{Hol}(\gamma) = \mathcal{P} \exp\left(-\oint_\gamma \Gamma^\mu_{\nu\rho} \, d\gamma^\rho\right)$$
 
@@ -92,7 +92,7 @@ This is the geometric formalization of the "alignment tax": the computational, o
 
 ## 17.5 Implications for Alignment Strategy
 
-The Superalignment Transport Theorem has three strategic implications:
+If the Superalignment Transport Conjecture holds, it has three strategic implications:
 
 **Implication 1: Monitor curvature, not just capability.** The alignment risk of a capability increase depends not on the magnitude of the increase but on the curvature of the value manifold in the region of the increase. A large capability increase in a flat region is safe (no holonomy). A small capability increase in a curved region is dangerous (large holonomy). The curvature alarm is the appropriate monitoring tool.
 
@@ -119,4 +119,4 @@ After the infrastructure expansion, the alarm threshold was raised (because the 
 
 ## Summary
 
-The superalignment problem --- aligning systems smarter than us --- is formalized as parallel transport on an extended manifold. The holonomy of the transport measures the irreducible alignment loss from capability asymmetry. Transport is lossless in flat regions (where the AI's extended value space does not interact with human values) and lossy in curved regions (where the interaction introduces alignment-distorting rotations). The alignment tax is the curvature cost: the computational and organizational cost of correcting the holonomy. The curvature alarm monitors the manifold's curvature during capability scaling and triggers capability pauses when the curvature exceeds the alignment infrastructure's verification capacity. ARIA-G's illustrative curvature monitoring shows the protocol: the alarm triggered at iteration 9, capability expansion paused, alignment infrastructure expanded, and training resumed with synchronization maintained.
+The superalignment problem --- aligning systems smarter than us --- is formalized as parallel transport on an extended manifold. Conjecture 17.1 (earlier text stated it as a theorem) holds that the holonomy of the transport measures the irreducible alignment loss from capability asymmetry. Transport is lossless in flat regions (where the AI's extended value space does not interact with human values) and lossy in curved regions (where the interaction introduces alignment-distorting rotations). The alignment tax is the curvature cost: the computational and organizational cost of correcting the holonomy. The curvature alarm monitors the manifold's curvature during capability scaling and triggers capability pauses when the curvature exceeds the alignment infrastructure's verification capacity. ARIA-G's illustrative curvature monitoring shows the protocol: the alarm triggered at iteration 9, capability expansion paused, alignment infrastructure expanded, and training resumed with synchronization maintained.

@@ -73,11 +73,11 @@
 - 7.5 Gauge Invariance as Alignment Definition
 - 7.6 Connection to Fairness, Safety, and Trust
 
-**Chapter 8: The No Escape Theorem --- and What Escapes It**
-- 8.1 The Crown Theorem
+**Chapter 8: The No Escape Conjecture --- and What Escapes It**
+- 8.1 The Crown Conjecture
 - 8.2 The Four Requirements
-- 8.3 What the Theorem Blocks
-- 8.4 What the Theorem Does Not Block
+- 8.3 What the Conjecture Blocks
+- 8.4 What the Conjecture Does Not Block
 - 8.5 The Safety Reduction
 - 8.6 The Feasibility Gradient
 - 8.7 ARIA-G's Architecture
@@ -110,7 +110,7 @@
 
 **Chapter 12: The Sycophancy Manifold**
 - 12.1 The Truth Manifold and the Approval Manifold
-- 12.2 The Sycophancy Manifold Theorem
+- 12.2 The Sycophancy Manifold Conjecture
 - 12.3 Why RLHF Produces Sycophancy
 - 12.4 The Sycophancy-Honesty Trade-Off as Manifold Curvature
 - 12.5 ARIA's Sycophancy Manifold
@@ -163,7 +163,7 @@
 **Chapter 18: Multi-Agent Alignment as Equilibrium**
 - 18.1 The Multi-Agent Alignment Problem
 - 18.2 The Bond Geodesic Equilibrium for AI
-- 18.3 The Divergence Theorem
+- 18.3 The Divergence Conjecture
 - 18.4 The Collective Alignment Gap
 - 18.5 Shared Value Tensor Architecture
 - 18.6 ARIA-G's Multi-Agent Redesign
@@ -173,7 +173,7 @@
 **Chapter 19: What AI Teaches the General Theory**
 - 19.1 The Kernel as Active Threat Surface
 - 19.2 Sycophancy as Universal Manifold Substitution
-- 19.3 The No Escape Theorem's Feasibility Gradient
+- 19.3 The No Escape Conjecture's Feasibility Gradient
 - 19.4 Multi-Agent Alignment as New Frontier
 - 19.5 Dynamic Manifolds
 
@@ -214,9 +214,9 @@
 **Appendix D: Proofs of Headline Theorems**
 - D.1 Reward Irrecoverability Theorem
 - D.2 Kernel Exploitation Theorem
-- D.3 Sycophancy Manifold Theorem
+- D.3 Sycophancy Manifold Conjecture, Clauses (ii) and (iv)
 - D.4 Constitutional Geometry Theorem
-- D.5 Superalignment Transport Theorem
+- D.5 Superalignment Transport Conjecture
 
 **Appendix E: Notation and Conventions**
 

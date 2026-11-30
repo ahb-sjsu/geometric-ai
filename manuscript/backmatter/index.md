@@ -147,7 +147,7 @@ Multi-dimensional feedback, 16.2
 ## N
 Nash equilibrium, 18.2
 Nine dimensions, 4.2
-No Escape Theorem, Ch. 8
+No Escape Conjecture for AI, Ch. 8
 NormKernel, App. B
 
 ## O
@@ -184,12 +184,12 @@ Shared value tensor architecture, 18.5
 Social impact ($D_6$), 4.2.6
 Specification gaming, 6.5
 Superalignment, Ch. 17
-Superalignment Transport Theorem, 17.4
+Superalignment Transport Conjecture, 17.4
 Sycophancy, 6.3, Ch. 12
   - as manifold substitution, 12.1
   - gradient (13.3-sigma), 12.2
   - as universal phenomenon, 19.2
-  - Sycophancy Manifold Theorem, 12.2
+  - Sycophancy Manifold Conjecture, 12.2
 
 ## T
 Tensor-valued objectives, 14.3

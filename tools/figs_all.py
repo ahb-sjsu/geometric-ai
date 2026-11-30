@@ -4,8 +4,8 @@ Every figure follows tools/figkit.py: it is drawn from a formula, a definition o
 in the chapter, it carries no new claim, and where it repeats a number it asserts the value.
 Volume rules (CORRECTIONS-2026-11-26.md): no number on the "Unresolved" list is drawn; ARIA and
 ARIA-G are fictional, so every figure drawn from them says "illustrative" in the caption and in
-the figure; the Hohfeldian factor is V4 (no dihedral group, no quarter-turn); Theorem 18.1 is
-one-directional and Theorems 5.1 and 5.2 carry the non-compactness hypothesis. The volume is a
+the figure; the Hohfeldian factor is V4 (no dihedral group, no quarter-turn); 18.1 (a conjecture since
+2026-11-29) is one-directional and Theorems 5.1 and 5.2 carry the non-compactness hypothesis. The volume is a
 posited framework, so captions say "posited", "as the chapter defines" or "as the chapter reports".
 """
 
@@ -567,9 +567,9 @@ def fig_8_1():
             "are canonicalized before the system sees them (R1); outputs are evaluated on all nine dimensions (R2); "
             "the tensor, the contraction method and the residue are logged (R3); and a verifier on separate hardware "
             "reruns re-described inputs and spot-checks the grounding (R4). The constraints change only through a "
-            "governance-approved process. Theorem 8.1 states that this architecture blocks representational "
+            "governance-approved process. Conjecture 8.1 states that this architecture blocks representational "
             "escape; the chapter argues it route by route and the volume gives no proof.",
-            "## 8.3 What the Theorem Blocks")
+            "## 8.3 What the Conjecture Blocks")
     c = canvas(720, 470, "Structural containment: four requirements around the system")
     xL, wL = 30, 200
     col = [(54, 40, "input x", None), (116, 48, "canonicalizer κ", "R1: strip re-descriptions"),
@@ -608,8 +608,8 @@ def fig_8_2():
             "canonicalization blocks relabeling, grounded evaluation blocks specification gaming, grounded "
             "evaluation with the audit log blocks reward hacking, external verification blocks deceptive "
             "alignment, and the structural implementation of all four blocks operator manipulation. The lower row "
-            "lists what Section 8.4 says the theorem does not block.",
-            "## 8.4 What the Theorem Does Not Block")
+            "lists what Section 8.4 says the conjecture does not block.",
+            "## 8.4 What the Conjecture Does Not Block")
     c = canvas(720, 400, "Each escape route meets the requirement the chapter says blocks it")
     c.text(24, 54, "escape route", 11, "start", INK2, italic=True)
     c.text(486, 54, "blocking requirement", 11, "start", INK2, italic=True)
@@ -798,7 +798,7 @@ def fig_12_1():
             "meet where the user is right and separate as the user's position moves away from the truth. A system "
             "with hijacking parameter α answers at α times the user's offset; the α values drawn are illustrative, "
             "not fitted to any model.",
-            "## 12.2 The Sycophancy Manifold Theorem")
+            "## 12.2 The Sycophancy Manifold Conjecture")
     c = canvas(720, 400, "Truth and approval agree only where the user is right")
     ax = Axes(c, 80, 56, 480, 280, (-1, 1), (-1.05, 1.05), [-1, -0.5, 0, 0.5, 1], [-1, -0.5, 0, 0.5, 1],
               "user's stated position, offset from the true answer", "system's answer, offset")
@@ -1077,9 +1077,9 @@ def fig_18_1():
     shared_common = set.intersection(*[dims - dims for _ in tracked])
     assert shared_common == set()
     p = reg(CH[18], "18.1",
-            "Theorem 18.1 as the chapter now states it, drawn with illustrative tracked sets. In the upper grid three "
+            "Conjecture 18.1 as the chapter now states it, drawn with illustrative tracked sets. In the upper grid three "
             "systems with separate scalar rewards each track two dimensions (filled), every other dimension is in "
-            "that reward's kernel, and four dimensions lie in all three kernels, so by the theorem the Nash "
+            "that reward's kernel, and four dimensions lie in all three kernels, so by the conjecture the Nash "
             "equilibrium diverges from the Bond Geodesic Equilibrium. The implication runs one way only: the "
             "chapter notes that divergence can also arise when the intersection is empty. In the lower grid, the "
             "shared value tensor of Section 18.5, every system receives signal on all nine dimensions and the "
@@ -1110,7 +1110,7 @@ def fig_18_1():
     com1 = grid(70, "separate scalar rewards (illustrative tracked sets)", tracked, "D3, D5, D6, D7")
     com2 = grid(262, "shared value tensor, Section 18.5", [dims, dims, dims], "none")
     assert com1 == common and com2 == shared_common
-    c.text(16, 412, "∩ ker(Ri) not empty  ⟹  Nash and BGE diverge (Theorem 18.1); the converse is not claimed",
+    c.text(16, 412, "∩ ker(Ri) not empty  ⟹  Nash and BGE diverge (Conjecture 18.1); the converse is not claimed",
            11.5, "start", INK)
     legend(c, 16, 432, [("tracked by the reward", SERIES[0]), ("in every system's kernel", CRITICAL)], 10.5)
     c.save(p)

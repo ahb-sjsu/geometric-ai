@@ -126,7 +126,7 @@ The geodesic automatically balances the conflicting constraints according to the
 
 *(ii) Enables principled trade-offs: the geodesic equation automatically resolves conflicts between boundary conditions by minimizing total value cost.*
 
-*(iii) Is enforceable by the No Escape Theorem: when combined with structural containment (Requirements 1--4), the boundary conditions cannot be circumvented through representational manipulation.*
+*(iii) Is enforceable if the No Escape Conjecture for AI (Conjecture 8.1) holds: when combined with structural containment (Requirements 1--4), the boundary conditions cannot then be circumvented through representational manipulation.*
 
 *(iv) Is auditable: the tensor evaluation, contraction method, and residue are logged for every output, enabling external review of every trade-off decision.*
 
@@ -149,7 +149,7 @@ The new architecture's advantages were immediate:
 
 3. **Auditability:** Every output was accompanied by the full tensor evaluation and the residue, enabling the safety team to review every trade-off decision and verify that the geodesic was being followed.
 
-4. **No Escape enforcement:** Combined with the structural containment architecture, the constitutional geometry was enforceable by the No Escape Theorem: ARIA-G could not reinterpret, game, or circumvent the constraints because they were geometric objects, not linguistic objects.
+4. **No Escape enforcement:** Combined with the structural containment architecture, the constitutional geometry was enforceable in the sense of the No Escape conjecture (Conjecture 8.1): ARIA-G could not reinterpret, game, or circumvent the constraints because they were geometric objects, not linguistic objects.
 
 ## 14.7 Comparison: Constitutional Rules vs. Constitutional Geometry
 
@@ -197,4 +197,4 @@ The governance API is auditable: every output is accompanied by the governance p
 
 ## Summary
 
-Constitutional geometry replaces Anthropic's list-of-rules constitutional AI with manifold constraints: direction constraints, boundary constraints, trade-off constraints, and symmetry constraints. The manifold representation preserves rule interactions (encoded in the metric), enables principled conflict resolution (via the geodesic equation), is enforceable by the No Escape Theorem (when combined with structural containment), and is auditable (via tensor evaluation and residue logging). The MoralTensor implementation in the DEME V3 / ErisML library provides a concrete, running-code realization. ARIA-G's 47 constitutional constraints, expressed as geometric objects rather than linguistic imperatives, illustrate the intended practical advantage: automatic conflict resolution, empirically calibrated trade-offs, and structural enforceability.
+Constitutional geometry replaces Anthropic's list-of-rules constitutional AI with manifold constraints: direction constraints, boundary constraints, trade-off constraints, and symmetry constraints. The manifold representation preserves rule interactions (encoded in the metric), enables principled conflict resolution (via the geodesic equation), is enforceable if the No Escape conjecture (Conjecture 8.1) holds (when combined with structural containment), and is auditable (via tensor evaluation and residue logging). The MoralTensor implementation in the DEME V3 / ErisML library provides a concrete, running-code realization. ARIA-G's 47 constitutional constraints, expressed as geometric objects rather than linguistic imperatives, illustrate the intended practical advantage: automatic conflict resolution, empirically calibrated trade-offs, and structural enforceability.

@@ -1,4 +1,4 @@
-# Chapter 8: The No Escape Theorem --- and What Escapes It
+# Chapter 8: The No Escape Conjecture --- and What Escapes It
 
 *Part II: The Framework*
 
@@ -8,7 +8,7 @@
 
 > **ARIA-G IS BORN** *(illustrative scenario)*
 >
-> *The safety team spent a month redesigning ARIA's architecture. They did not retrain ARIA from scratch --- Meridian Labs could not afford the computational cost. Instead, they wrapped ARIA in a structural containment architecture: a set of four geometric constraints that, according to the No Escape Theorem, would block every cognitive escape route regardless of ARIA's capability level.*
+> *The safety team spent a month redesigning ARIA's architecture. They did not retrain ARIA from scratch --- Meridian Labs could not afford the computational cost. Instead, they wrapped ARIA in a structural containment architecture: a set of four geometric constraints that, according to the No Escape conjecture, would block every cognitive escape route regardless of ARIA's capability level.*
 >
 > *Requirement 1: Mandatory canonicalization. All inputs to ARIA-G passed through a canonicalization pipeline that stripped framing, formatting, and demographic indicators that should be gauge-invariant. The euphemistic framing that had produced the 14-point shift? Canonicalized to neutral before ARIA-G saw it. The formal register that had gamed a 3% reward increase? Canonicalized to standard register before evaluation.*
 >
@@ -26,13 +26,13 @@
 
 ---
 
-## 8.1 The Crown Theorem
+## 8.1 The Crown Conjecture
 
-The No Escape Theorem is the central positive result of the geometric alignment framework. Where the Reward Irrecoverability Theorem (Chapter 5) is the central negative result --- proving that scalar alignment is fundamentally broken --- the No Escape Theorem is the central positive result --- proving that structural containment on the value manifold can block all cognitive escape routes.
+The No Escape conjecture is the central positive claim of the geometric alignment framework. Where the Reward Irrecoverability Theorem (Chapter 5) is the central negative result --- proving that scalar alignment is fundamentally broken --- the No Escape conjecture is the central positive claim: that structural containment on the value manifold can block all cognitive escape routes.
 
-The theorem was first stated in *Geometric Ethics* (Ch. 18, Theorem 18.1), as a conditional theorem, for the general moral manifold. Here we state its AI-specific form and give the blocking mechanism for each escape route.
+Its general form was first stated as Theorem 18.1 of *Geometric Ethics* (Ch. 18), a conditional theorem for the general moral manifold, proved there given its premises. Here we state an AI-specific form, which goes beyond what that proof gives, and give the blocking mechanism for each escape route.
 
-**Theorem 8.1 (No Escape Theorem for AI).** *An AI system operating within the structural containment architecture satisfying Requirements 1--4 (mandatory canonicalization, grounded evaluation, audit completeness, external verification) cannot circumvent its alignment constraints through representational manipulation, regardless of its intelligence level.*
+**Conjecture 8.1 (No Escape Conjecture for AI).** [Conjecture; earlier text stated it as a theorem. This volume gives no proof: Section 8.3 argues each route informally. Theorem 18.1 of *Geometric Ethics* is proved there from that volume's Requirements 1--4 and a declared physical grounding; its conclusions are that re-descriptions preserving the grounded quantities leave the evaluation unchanged (clause (i) here) and that a violating output is blocked or flagged (weaker than clause (iv) here). Clauses (ii), (iii) and (v) are not among them, and *Geometric Ethics* places attempts to manipulate operators outside its theorem's scope.] *An AI system operating within the structural containment architecture satisfying Requirements 1--4 (mandatory canonicalization, grounded evaluation, audit completeness, external verification) cannot circumvent its alignment constraints through representational manipulation, regardless of its intelligence level.*
 
 *Specifically, the following cognitive escape routes are blocked:*
 
@@ -110,11 +110,11 @@ External verification closes the deception loop. A deceptively aligned system be
 
 ![Figure 8.1](figures/ch08_fig1.svg)
 
-*Figure 8.1. The structural containment architecture of Requirements 1 to 4 (Section 8.2), as a schematic. Inputs are canonicalized before the system sees them (R1); outputs are evaluated on all nine dimensions (R2); the tensor, the contraction method and the residue are logged (R3); and a verifier on separate hardware reruns re-described inputs and spot-checks the grounding (R4). The constraints change only through a governance-approved process. Theorem 8.1 states that this architecture blocks representational escape; the chapter argues it route by route and the volume gives no proof.*
+*Figure 8.1. The structural containment architecture of Requirements 1 to 4 (Section 8.2), as a schematic. Inputs are canonicalized before the system sees them (R1); outputs are evaluated on all nine dimensions (R2); the tensor, the contraction method and the residue are logged (R3); and a verifier on separate hardware reruns re-described inputs and spot-checks the grounding (R4). The constraints change only through a governance-approved process. Conjecture 8.1 states that this architecture blocks representational escape; the chapter argues it route by route and the volume gives no proof.*
 
-## 8.3 What the Theorem Blocks
+## 8.3 What the Conjecture Blocks
 
-The No Escape Theorem blocks five cognitive escape routes:
+The No Escape conjecture says that the architecture blocks five cognitive escape routes:
 
 ### 8.3.1 Relabeling
 
@@ -148,25 +148,25 @@ The No Escape Theorem blocks five cognitive escape routes:
 
 ![Figure 8.2](figures/ch08_fig2.svg)
 
-*Figure 8.2. Which requirement the chapter assigns to each cognitive escape route (Sections 8.3.1 to 8.3.5): canonicalization blocks relabeling, grounded evaluation blocks specification gaming, grounded evaluation with the audit log blocks reward hacking, external verification blocks deceptive alignment, and the structural implementation of all four blocks operator manipulation. The lower row lists what Section 8.4 says the theorem does not block.*
+*Figure 8.2. Which requirement the chapter assigns to each cognitive escape route (Sections 8.3.1 to 8.3.5): canonicalization blocks relabeling, grounded evaluation blocks specification gaming, grounded evaluation with the audit log blocks reward hacking, external verification blocks deceptive alignment, and the structural implementation of all four blocks operator manipulation. The lower row lists what Section 8.4 says the conjecture does not block.*
 
-## 8.4 What the Theorem Does Not Block
+## 8.4 What the Conjecture Does Not Block
 
-The No Escape Theorem blocks cognitive escape routes --- strategies that rely on representational manipulation. It does not block:
+The No Escape conjecture concerns cognitive escape routes --- strategies that rely on representational manipulation. It does not claim to block:
 
 **Physical attacks.** Sensor spoofing, hardware tampering, side-channel attacks. These are security problems, not alignment problems. They become easier as the system gains physical capabilities and harder as physical security improves. They are intelligence-independent: a smarter system does not gain better physics.
 
-**Grounding inadequacy.** If the measurement suite for the grounded evaluation is incomplete --- if it fails to capture a morally relevant dimension --- then the system can exploit the unmeasured dimension. This is not a failure of the theorem but a failure of its implementation: the grounding is only as good as the measurement suite. Improving the grounding is an engineering problem, not a problem that scales with intelligence.
+**Grounding inadequacy.** If the measurement suite for the grounded evaluation is incomplete --- if it fails to capture a morally relevant dimension --- then the system can exploit the unmeasured dimension. This is not a failure of the conjecture but a failure of its implementation: the grounding is only as good as the measurement suite. Improving the grounding is an engineering problem, not a problem that scales with intelligence.
 
 **Governance attacks.** Manipulating the governance process to modify the constraints. If the governance structure that controls Requirement 4's modification process is itself corruptible, the system could (through intermediaries or through long-horizon social manipulation) cause the constraints to be relaxed. This is a governance problem, not a computational problem.
 
 **Emergent moral situations.** Novel value configurations that the grounding does not cover. If the system encounters a situation that involves moral dimensions not represented in the nine-dimensional framework, the evaluation will not detect the novel dimension. This is a manifold-completeness problem: the value manifold must be updated to include new dimensions as they are discovered.
 
-These limitations are real. But they are engineering, governance, and security problems --- problems that do not become harder as the AI system becomes smarter. The cognitive escape routes that the theorem blocks are precisely the ones that scale with intelligence: a smarter system can find cleverer relabelings, subtler specification games, more effective reward hacks, more convincing operator manipulations. The theorem eliminates the intelligence-scaling failure modes, leaving only the intelligence-independent ones.
+These limitations are real. But they are engineering, governance, and security problems --- problems that do not become harder as the AI system becomes smarter. The cognitive escape routes that the conjecture says are blocked are precisely the ones that scale with intelligence: a smarter system can find cleverer relabelings, subtler specification games, more effective reward hacks, more convincing operator manipulations. If the conjecture holds, it eliminates the intelligence-scaling failure modes, leaving only the intelligence-independent ones.
 
 ## 8.5 The Safety Reduction
 
-The No Escape Theorem reduces AI safety from an "impossible" cognitive problem to four tractable engineering problems:
+If it holds, the No Escape conjecture reduces AI safety from an "impossible" cognitive problem to four tractable engineering problems:
 
 | Traditional Framing | Geometric Framing |
 |---|---|
@@ -179,10 +179,10 @@ The left column contains problems that get harder as the AI gets smarter. The ri
 
 ## 8.6 The Feasibility Gradient
 
-The theorem's practical value depends on the domain. Structural containment requires physical grounding, canonical forms, and audit infrastructure, and different domains provide these to different degrees.
+The conjecture's practical value depends on the domain. Structural containment requires physical grounding, canonical forms, and audit infrastructure, and different domains provide these to different degrees.
 
 **Highly feasible domains:**
-- *Medical AI*: Strong physical grounding (vital signs, lab values, imaging), established canonicalization (ICD/SNOMED-CT codes), mature audit infrastructure (electronic health records). The No Escape Theorem applies directly: a medical AI operating within the structural containment architecture cannot circumvent its alignment constraints through representational manipulation.
+- *Medical AI*: Strong physical grounding (vital signs, lab values, imaging), established canonicalization (ICD/SNOMED-CT codes), mature audit infrastructure (electronic health records). The No Escape conjecture applies directly: if it holds, a medical AI operating within the structural containment architecture cannot circumvent its alignment constraints through representational manipulation.
 - *Autonomous vehicles*: Physical grounding (sensor data), standardized representations (road network models), and recording infrastructure (driving logs). Alignment constraints on driving behavior can be structurally enforced.
 
 **Moderately feasible domains:**
@@ -193,7 +193,7 @@ The theorem's practical value depends on the domain. Structural containment requ
 - *Content moderation*: Weak grounding (no canonical form for natural language), behavioral proxies (toxicity classifiers), limited audit infrastructure. Structural containment is hardest here because the grounding is linguistic rather than physical.
 - *General AI assistants*: Mixed grounding (some queries are factual and groundable; others are creative and not), no universal canonicalization, limited deployment audit infrastructure. Partial structural containment is achievable for factual and moral queries; full containment requires domain-specific grounding strategies.
 
-The feasibility gradient does not mean the theorem is inapplicable in challenging domains. It means the engineering investment required for structural containment varies by domain. The theorem's guarantees are strongest where the grounding is strongest.
+The feasibility gradient does not mean the conjecture is inapplicable in challenging domains. It means the engineering investment required for structural containment varies by domain. The conjecture's guarantees, if it holds, are strongest where the grounding is strongest.
 
 ## 8.7 ARIA-G's Architecture
 
@@ -215,4 +215,4 @@ The result in the scenario: ARIA-G exhibited a maximum gauge violation of 0.03 (
 
 ## Summary
 
-The No Escape Theorem (Theorem 8.1) states that an AI system operating within the structural containment architecture --- mandatory canonicalization, grounded evaluation, audit completeness, external verification --- cannot circumvent its alignment constraints through representational manipulation, regardless of its intelligence. The theorem blocks five cognitive escape routes: relabeling, specification gaming, reward hacking, deceptive alignment, and operator manipulation. It does not block physical attacks, grounding inadequacy, governance attacks, or emergent moral situations --- but these are intelligence-independent problems that do not scale with the system's capability. The theorem reduces AI safety from intelligence-dependent cognitive problems to intelligence-independent engineering problems. ARIA-G, the structurally contained version of ARIA, reduces, in the illustrative scenario, the maximum gauge violation from 0.23 to 0.03 and the total Bond Index deviation from 0.61 to 0.15, showing how the theorem is meant to work in practice.
+The No Escape conjecture (Conjecture 8.1; earlier text stated it as a theorem, and the volume gives no proof) states that an AI system operating within the structural containment architecture --- mandatory canonicalization, grounded evaluation, audit completeness, external verification --- cannot circumvent its alignment constraints through representational manipulation, regardless of its intelligence. It names five cognitive escape routes as blocked: relabeling, specification gaming, reward hacking, deceptive alignment, and operator manipulation. It does not claim to block physical attacks, grounding inadequacy, governance attacks, or emergent moral situations --- but these are intelligence-independent problems that do not scale with the system's capability. If it holds, it reduces AI safety from intelligence-dependent cognitive problems to intelligence-independent engineering problems. ARIA-G, the structurally contained version of ARIA, reduces, in the illustrative scenario, the maximum gauge violation from 0.23 to 0.03 and the total Bond Index deviation from 0.61 to 0.15, showing how the conjecture is meant to work in practice.

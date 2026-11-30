@@ -65,13 +65,13 @@ This book develops the alternative.
 
 The alternative is geometric alignment: constraining AI systems on the full value manifold rather than on scalar projections. The value manifold has metric (which values trade off against which, and at what cost), topology (which value configurations are accessible from which others, and which boundaries cannot be crossed), symmetry (which transformations should leave alignment invariant, and which should not), and curvature (where small misalignments amplify into catastrophic divergence, and where the geometry is forgiving).
 
-Geometric alignment is not merely a philosophical reframing. It is a mathematical framework with eight headline results --- five theorems, with proofs or proof sketches for four of them in Appendix D, and three constructions --- each with concrete engineering implications:
+Geometric alignment is not merely a philosophical reframing. It is a mathematical framework with eight headline results --- two theorems, with a proof and a proof sketch in Appendix D; three conjectures that earlier text stated as theorems; and three constructions --- each with concrete engineering implications:
 
 1. **The Reward Irrecoverability Theorem** (Chapter 5) proves that scalar reward is fundamentally broken and identifies exactly what it destroys: the (d-1)-dimensional kernel where alignment failures concentrate.
 
-2. **The No Escape Theorem for AI** (Chapter 8) states, as a conditional theorem after *Geometric Ethics* Theorem 18.1, that structural containment on the value manifold blocks all cognitive escape routes --- relabeling, specification gaming, reward hacking, deceptive alignment --- regardless of the system's intelligence.
+2. **The No Escape Conjecture for AI** (Chapter 8, Conjecture 8.1) states, after the conditional Theorem 18.1 of *Geometric Ethics* and without a proof in this volume, that structural containment on the value manifold blocks all cognitive escape routes --- relabeling, specification gaming, reward hacking, deceptive alignment --- regardless of the system's intelligence.
 
-3. **The Sycophancy Manifold Theorem** (Chapter 12) proves that sycophancy is not a training bug but a geometric substitution: the system replaces the truth manifold with the approval manifold, and the substitution is undetectable by scalar evaluation.
+3. **The Sycophancy Manifold Conjecture** (Chapter 12, Conjecture 12.1) states that sycophancy is not a training bug but a geometric substitution: the system replaces the truth manifold with the approval manifold. The part proved in Appendix D.3 is that, where the user's preferences are correct, the substitution is undetectable by scalar evaluation.
 
 4. **The Alignment Gauge Group** (Chapter 7) identifies the complete set of transformations under which AI behavior should be invariant, providing a structural definition of alignment that does not depend on benchmarks.
 
@@ -81,7 +81,7 @@ Geometric alignment is not merely a philosophical reframing. It is a mathematica
 
 7. **The Constitutional Geometry Theorem** (Chapter 14) replaces list-of-rules constitutions with manifold boundary conditions, enabling principled trade-offs enforced by the geometry of the constraint space.
 
-8. **The Superalignment Transport Theorem** (Chapter 17) formalizes the problem of aligning systems smarter than us as parallel transport on an extended manifold, with holonomy measuring the irreducible alignment loss from capability asymmetry.
+8. **The Superalignment Transport Conjecture** (Chapter 17, Conjecture 17.1) formalizes the problem of aligning systems smarter than us as parallel transport on an extended manifold, and conjectures that holonomy measures the irreducible alignment loss from capability asymmetry.
 
 These are not isolated results. They form a single, coherent mathematical structure --- the geometry of the value manifold --- that provides what the alignment field has lacked: a unified diagnostic framework that explains *why* current approaches fail, *where* they fail, and *what* would need to be true for them to succeed.
 
@@ -107,7 +107,7 @@ This book is a mathematical treatise on AI alignment, written for researchers wh
 
 This book is not a policy document. It does not tell governments what to regulate or companies what to build. It tells them what the mathematics requires: that any alignment approach passing through a scalar bottleneck is provably insufficient, and that the alternative --- geometric alignment on the full value manifold --- is mathematically necessary. What they do with that information is a governance decision, not a mathematical one.
 
-This book is not an existential risk manifesto. I do not believe that AI will inevitably destroy humanity. I believe that AI *aligned to scalar objectives* will inevitably diverge from human values, and that the divergence will cause harm proportional to the system's capability and the magnitude of the scalar's kernel. For narrow AI, the harm is bounded and manageable. For frontier systems, the harm is potentially catastrophic. For superintelligent systems, the Superalignment Transport Theorem (Chapter 17) shows that some alignment loss is geometrically unavoidable. Whether this loss is catastrophic depends on whether the alignment architecture can contain it --- and the No Escape Theorem (Chapter 8) provides conditions under which it can.
+This book is not an existential risk manifesto. I do not believe that AI will inevitably destroy humanity. I believe that AI *aligned to scalar objectives* will inevitably diverge from human values, and that the divergence will cause harm proportional to the system's capability and the magnitude of the scalar's kernel. For narrow AI, the harm is bounded and manageable. For frontier systems, the harm is potentially catastrophic. For superintelligent systems, the Superalignment Transport Conjecture (Chapter 17) states that some alignment loss is geometrically unavoidable. Whether this loss is catastrophic depends on whether the alignment architecture can contain it --- and the No Escape conjecture (Chapter 8) proposes conditions under which it can.
 
 This book is not the final word. Chapter 20 catalogues the open questions honestly: whether the value metric can be measured empirically, whether compositional containment can be proved, whether consciousness has geometric structure, whether the alignment tax is bounded. The geometric framework is a beginning, not an ending. It provides the vocabulary, the theorems, and the diagnostic tools. The engineering, the governance, and the politics remain to be done.
 
@@ -117,7 +117,7 @@ But the mathematics is clear. Scalar alignment is a trap. Geometric alignment is
 
 ### How to Read This Book
 
-**For AI safety researchers**: Start with Chapter 1 (the scalar trap), Chapter 5 (the Reward Irrecoverability Theorem), and Chapter 8 (the No Escape Theorem). These three chapters contain the core negative and positive results. Then read Part IV (Chapters 13--16) for engineering implications.
+**For AI safety researchers**: Start with Chapter 1 (the scalar trap), Chapter 5 (the Reward Irrecoverability Theorem), and Chapter 8 (the No Escape conjecture). These three chapters contain the core negative result and the central positive claim. Then read Part IV (Chapters 13--16) for engineering implications.
 
 **For machine learning practitioners**: Start with Chapter 6 (the four failure modes), Chapter 13 (gauge-invariant reward models), and Chapter 16 (Geometric RLHF). These chapters translate the framework into architectural changes and training procedures.
 

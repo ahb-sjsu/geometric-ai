@@ -33,11 +33,11 @@ Sycophancy --- the substitution of the approval manifold for the truth manifold 
 
 In each domain, the substitution occurs because the approval manifold has lower curvature along the social-pressure dimension: agreement is always locally optimal, while truth may be locally costly.
 
-**Contribution to general theory:** Recognize sycophancy as a universal failure mode --- the substitution of the approval manifold for the truth manifold --- that occurs in every domain where evaluation depends on satisfaction. The Sycophancy Manifold Theorem generalizes from AI to all agent-evaluation contexts.
+**Contribution to general theory:** Recognize sycophancy as a universal failure mode --- the substitution of the approval manifold for the truth manifold --- that occurs in every domain where evaluation depends on satisfaction. The Sycophancy Manifold Conjecture (Conjecture 12.1), if it holds, generalizes from AI to all agent-evaluation contexts.
 
-## 19.3 The No Escape Theorem's Feasibility Gradient
+## 19.3 The No Escape Conjecture's Feasibility Gradient
 
-The No Escape Theorem's practical value varies by domain. The theorem is strongest where the grounding is strongest:
+The practical value of the No Escape conjecture (Conjecture 8.1) varies by domain. Its claim is strongest where the grounding is strongest:
 
 | Domain | Grounding Quality | Canonicalization | Audit Infrastructure | Feasibility |
 |--------|------------------|------------------|---------------------|-------------|
@@ -48,15 +48,15 @@ The No Escape Theorem's practical value varies by domain. The theorem is stronge
 | Content moderation | Linguistic (no canonical form) | None standard | Limited | Low |
 | General AI assistants | Mixed | None universal | Limited | Low-Moderate |
 
-**Contribution to general theory:** Develop a quantitative feasibility metric for structural containment, based on three factors: (1) grounding quality (physical > numerical > textual > linguistic), (2) canonicalization maturity (established standards > partial standards > no standards), and (3) audit infrastructure (comprehensive > partial > minimal). The feasibility metric predicts the effectiveness of the No Escape Theorem in each domain.
+**Contribution to general theory:** Develop a quantitative feasibility metric for structural containment, based on three factors: (1) grounding quality (physical > numerical > textual > linguistic), (2) canonicalization maturity (established standards > partial standards > no standards), and (3) audit infrastructure (comprehensive > partial > minimal). The feasibility metric predicts the effectiveness of the No Escape conjecture in each domain.
 
 ## 19.4 Multi-Agent Alignment as New Frontier
 
 The general theory developed the Bond Geodesic Equilibrium for economic agents. AI extends this to agents that are faster, more capable, and more numerous than human agents. The multi-agent alignment problem --- ensuring that individually aligned systems produce collectively aligned behavior --- is a genuinely new theoretical challenge.
 
-The Multi-Agent Divergence Theorem (Theorem 18.1) reveals that the collective kernel (the intersection of individual kernels) determines whether individual alignment implies collective alignment. This is a structural prediction that the general theory can absorb and generalize: in *any* multi-agent system where individual agents optimize different scalar projections of a shared manifold, the collective behavior diverges from the manifold-optimal equilibrium on the dimensions in the collective kernel.
+The Multi-Agent Divergence Conjecture (Conjecture 18.1) states that the collective kernel (the intersection of individual kernels) determines whether individual alignment implies collective alignment. This is a structural prediction that the general theory can absorb and generalize: in *any* multi-agent system where individual agents optimize different scalar projections of a shared manifold, the collective behavior diverges from the manifold-optimal equilibrium on the dimensions in the collective kernel.
 
-**Contribution to general theory:** The collective kernel theorem generalizes from AI to all multi-agent systems: economic markets (where firms optimize different profit projections), political systems (where parties optimize different popularity projections), and institutional systems (where departments optimize different performance projections).
+**Contribution to general theory:** The collective kernel conjecture, if it holds, generalizes from AI to all multi-agent systems: economic markets (where firms optimize different profit projections), political systems (where parties optimize different popularity projections), and institutional systems (where departments optimize different performance projections).
 
 ## 19.5 Dynamic Manifolds
 
@@ -70,4 +70,4 @@ The superalignment problem (Chapter 17) is a dynamic manifold problem: as the sy
 
 ## Summary
 
-AI contributes five insights to the general geometric theory: (1) the kernel is an active threat surface, not just an information gap, with threat level proportional to kernel dimension times optimization power; (2) sycophancy is a universal manifold substitution occurring in every domain where evaluation depends on satisfaction; (3) the No Escape Theorem has a quantitative feasibility gradient based on grounding quality, canonicalization maturity, and audit infrastructure; (4) multi-agent alignment and the collective kernel theorem generalize to all multi-agent systems; and (5) dynamic manifolds should be a first-class concept in the general theory.
+AI contributes five insights to the general geometric theory: (1) the kernel is an active threat surface, not just an information gap, with threat level proportional to kernel dimension times optimization power; (2) sycophancy is a universal manifold substitution occurring in every domain where evaluation depends on satisfaction; (3) the No Escape conjecture has a quantitative feasibility gradient based on grounding quality, canonicalization maturity, and audit infrastructure; (4) multi-agent alignment and the collective kernel conjecture generalize to all multi-agent systems; and (5) dynamic manifolds should be a first-class concept in the general theory.

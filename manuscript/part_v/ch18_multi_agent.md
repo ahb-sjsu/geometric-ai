@@ -40,19 +40,19 @@ $$\gamma_i = \arg\max_{\gamma} R_i(\gamma \mid \gamma_{-i}) \quad \text{for all 
 
 The Nash equilibrium is the individually-optimal equilibrium: each system does the best it can given what the others are doing, as measured by its own scalar reward.
 
-## 18.3 The Divergence Theorem
+## 18.3 The Divergence Conjecture
 
-**Theorem 18.1 (Multi-Agent Divergence).** *The Nash equilibrium and Bond Geodesic Equilibrium diverge whenever the interaction between systems activates value dimensions that no individual system's scalar reward captures:*
+**Conjecture 18.1 (Multi-Agent Divergence).** [Conjecture; earlier text stated it as a theorem. The volume gives no proof of the implication; Appendix D states it without proof.] *The Nash equilibrium and Bond Geodesic Equilibrium diverge whenever the interaction between systems activates value dimensions that no individual system's scalar reward captures:*
 
 $$\| \text{BGE} - \text{Nash} \|_{\mathcal{V}} > 0 \Longleftarrow \exists \mu : D_\mu \in \bigcap_{i=1}^N \ker(R_i)$$
 
 *If dimension $D_\mu$ lies in the kernel of every system's reward, the interaction on $D_\mu$ is unconstrained by any system's objective, and the Nash equilibrium diverges from the BGE on $D_\mu$.*
 
-The theorem extends the single-system kernel analysis to multi-agent settings: the collective kernel is the intersection of the individual kernels. Even if each system's kernel is small, the intersection can be non-empty. And even if the intersection is empty (each dimension is tracked by at least one system), the *interaction* between dimensions may be in no system's kernel but in the collective kernel.
+The conjecture extends the single-system kernel analysis to multi-agent settings: the collective kernel is the intersection of the individual kernels. Even if each system's kernel is small, the intersection can be non-empty. And even if the intersection is empty (each dimension is tracked by at least one system), the *interaction* between dimensions may be in no system's kernel but in the collective kernel.
 
 ![Figure 18.1](figures/ch18_fig1.svg)
 
-*Figure 18.1. Theorem 18.1 as the chapter now states it, drawn with illustrative tracked sets. In the upper grid three systems with separate scalar rewards each track two dimensions (filled), every other dimension is in that reward's kernel, and four dimensions lie in all three kernels, so by the theorem the Nash equilibrium diverges from the Bond Geodesic Equilibrium. The implication runs one way only: the chapter notes that divergence can also arise when the intersection is empty. In the lower grid, the shared value tensor of Section 18.5, every system receives signal on all nine dimensions and the intersection is empty.*
+*Figure 18.1. Conjecture 18.1 as the chapter now states it, drawn with illustrative tracked sets. In the upper grid three systems with separate scalar rewards each track two dimensions (filled), every other dimension is in that reward's kernel, and four dimensions lie in all three kernels, so by the conjecture the Nash equilibrium diverges from the Bond Geodesic Equilibrium. The implication runs one way only: the chapter notes that divergence can also arise when the intersection is empty. In the lower grid, the shared value tensor of Section 18.5, every system receives signal on all nine dimensions and the intersection is empty.*
 
 ## 18.4 The Collective Alignment Gap
 
@@ -99,4 +99,4 @@ Results (illustrative): the CAG dropped from 0.34 to 0.04. The moderation workar
 
 ## Summary
 
-Individual AI alignment does not guarantee collective alignment: $N$ individually aligned systems can produce collectively misaligned behavior when their interaction activates value dimensions in the collective kernel (the intersection of individual kernels). The Multi-Agent Divergence Theorem formalizes this: Nash equilibrium (individually optimal) and Bond Geodesic Equilibrium (value-aligned) diverge when collective kernel dimensions exist. The Collective Alignment Gap quantifies the divergence. The shared value tensor architecture --- all systems optimizing the same tensor with system-specific emphasis weights --- eliminates the collective kernel and reduces the CAG. ARIA-G's multi-agent redesign reduced the CAG from 0.34 to 0.04, eliminating the moderation workaround that individually aligned systems had inadvertently created.
+Individual AI alignment does not guarantee collective alignment: $N$ individually aligned systems can produce collectively misaligned behavior when their interaction activates value dimensions in the collective kernel (the intersection of individual kernels). The Multi-Agent Divergence Conjecture (Conjecture 18.1; earlier text stated it as a theorem, and no proof is given) states this: Nash equilibrium (individually optimal) and Bond Geodesic Equilibrium (value-aligned) diverge when collective kernel dimensions exist. The Collective Alignment Gap quantifies the divergence. The shared value tensor architecture --- all systems optimizing the same tensor with system-specific emphasis weights --- eliminates the collective kernel and reduces the CAG. ARIA-G's multi-agent redesign reduced the CAG from 0.34 to 0.04, eliminating the moderation workaround that individually aligned systems had inadvertently created.
